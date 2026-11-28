@@ -1,7 +1,7 @@
 export default function Header() {
     return (
         <div className="w-11/12 max-w-3xl text-center mx-auto h-screen flex flex-col items-center justify-center gap-4">
-            <img  alt="" className="rounded-full w-32" />
+            <img  alt="" className="rounded-full w-32 mt-8" />
             <h3 className="flex items-end gap-2 text-xl md:text-2xl mb-3 font-courier">
                 ¡Hola! Soy<span className="dark:text-yellow-400 text-zinc-900 font-bold">Diego Luna</span>
                 <img src="./assets/hand-icon.png" alt="" className="w-6 mb-1" />
