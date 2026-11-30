@@ -13,10 +13,10 @@ export default function Work() {
       link: "https://calledmediego.github.io/el-patriota-portal-noticias/inicio/", // Agrega aquí la URL de la demo.
     },
     {
-      name: "Geo based app",
-      icon: "./assets/work-2.png",
-      description: "mobile app",
-      link: "",
+      name: "App de Músicas y Podcasts",
+      icon: "./img/soundwave.png",
+      description: "MVP",
+      link: "https://soundwave-zig9.onrender.com/",
     },
     {
       name: "E-commerce Skinet",
