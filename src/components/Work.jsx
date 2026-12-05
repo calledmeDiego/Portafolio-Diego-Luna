@@ -10,7 +10,7 @@ export default function Work() {
       name: "Portal de Noticias - El Patriota",
       icon: "./img/elpatriota.png",
       description: "Diseño Web",
-      link: "https://calledmediego.github.io/el-patriota-portal-noticias/inicio/", // Agrega aquí la URL de la demo.
+      link: "https://calledmediego.github.io/el-patriota-portal-noticias/inicio/", 
     },
     {
       name: "App de Músicas y Podcasts",
@@ -22,19 +22,19 @@ export default function Work() {
       name: "E-commerce Skinet",
       icon: "./img/skinet.jpg",
       description: "App Fullstack",
-      link: "",
+      link: "https://skinet-portfolio-diego-a0gdfhfccpfcgafd.chilecentral-01.azurewebsites.net/",
     },
     {
       name: "Sitio Web Blog Personal",
       icon: "./img/blog.jpg",
       description: "App Fullstack",
-      link: "",
+      link: "https://github.com/calledmeDiego/Blog-Code-Pulse",
     },
     {
       name: "Sistema de gestión de información",
       icon: "./img/archivoregional.jpg",
       description: "Mini-ERP",
-      link: "",
+      link: "https://github.com/calledmeDiego/aspPrueba",
     }
   ];
 
