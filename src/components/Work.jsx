@@ -7,6 +7,12 @@ export default function Work() {
 
   const work = [
     {
+      name: "Ventas y Logística - Modepsa",
+      icon: "./img/modepsa.png",
+      description: "Servicio Web",
+      link: "https://modepsa.netlify.app/login", 
+    },
+    {
       name: "Portal de Noticias - El Patriota",
       icon: "./img/elpatriota.png",
       description: "Diseño Web",
