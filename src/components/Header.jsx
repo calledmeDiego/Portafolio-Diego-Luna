@@ -15,10 +15,10 @@ export default function Header() {
                     Contactame<img src="./assets/right-arrow-white.png" alt="" className="w-4 brightness-0" />
                 </a>
 
-                <a href="./assets/dev-icon.png" download
+                {/* <a href="https://drive.google.com/file/d/1hE5hC3NXpmgRtAr1lgS_FlUmrhj55Zaq/view" target="_blank"
                     className="px-10 py-2.5 rounded-full border border-fieldBorder hover:bg-zinc-100 dark:hover:bg-darkHover flex items-center gap-2 bg-white dark:bg-transparent dark:text-zinc-50 font-courier uppercase">
                     Mi CV <img src="./assets/download-icon.png" alt="" className="w-4 dark:invert" />
-                </a>
+                </a> */}
             </div>
         </div>
     )
